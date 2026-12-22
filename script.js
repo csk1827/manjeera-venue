@@ -56,8 +56,8 @@ languageOptions.forEach((option) => {
   option.addEventListener("click", () => setLanguage(option.dataset.language));
 });
 
-let initialLanguage = "en";
+let initialLanguage = "te";
 try {
-  initialLanguage = localStorage.getItem("manjeera-language") || "en";
+  initialLanguage = localStorage.getItem("manjeera-language") || "te";
 } catch (_) {}
 setLanguage(initialLanguage === "te" ? "te" : "en");
