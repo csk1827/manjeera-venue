@@ -336,11 +336,11 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
   .footer-nav { grid-column: 1 / -1; grid-template-columns: repeat(4, auto); justify-content: start; gap: 20px; }
 }
 @media (max-width: 640px) {
-  .hero { min-height: max(660px, calc(100svh - 70px)); height: auto; flex-direction: column; align-items: stretch; justify-content: flex-start; }
-  .hero-image { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 1672 / 941; flex: 0 0 auto; background-position: center; background-size: cover; }
+  .hero { min-height: max(900px, calc(100svh + 60px)); height: auto; flex-direction: column; align-items: stretch; justify-content: flex-start; }
+  .hero-image { background-color: var(--navy-deep); background-image: url("assets/edupayala-hero-mobile.webp"); background-position: center top; background-repeat: no-repeat; background-size: 100% auto; }
   .hero-image::before, .hero-image::after { display: none; }
-  .hero-shade { display: none; }
-  .hero-content { width: 100%; margin: 0; padding: 28px 7% 58px; background: linear-gradient(180deg, var(--navy), var(--navy-deep)); }
+  .hero-shade { display: block; background: linear-gradient(180deg, rgba(7,19,35,.08) 0%, rgba(7,19,35,.08) 30%, rgba(7,19,35,.34) 48%, rgba(13,29,49,.9) 72%, var(--navy-deep) 100%), linear-gradient(90deg, rgba(7,19,35,.38), transparent 82%); }
+  .hero-content { width: 100%; margin: auto 0 0; padding: 28px 7% 76px; background: linear-gradient(180deg, transparent, rgba(13,29,49,.78) 22%, var(--navy-deep) 58%); }
   .hero h1 { font-size: clamp(43px, 12vw, 59px); line-height: 1.16; }
   .hero-copy { max-width: 330px; }
   .destination-story { grid-template-columns: 1fr; gap: 32px; padding-top: 70px; padding-bottom: 75px; }
