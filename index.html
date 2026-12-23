@@ -17,6 +17,10 @@
       <symbol id="phone-icon" viewBox="0 0 24 24">
         <path d="M6.6 2.8 9.5 2c.7-.2 1.4.2 1.6.9l1.2 3.7c.2.6 0 1.2-.5 1.6l-1.8 1.4a14.5 14.5 0 0 0 4.4 4.4l1.4-1.8c.4-.5 1-.7 1.6-.5l3.7 1.2c.7.2 1.1.9.9 1.6l-.8 2.9c-.2.6-.7 1-1.3 1A17 17 0 0 1 2.6 4.1c0-.6.4-1.1 1-1.3l3-.8Z"/>
       </symbol>
+      <symbol id="location-icon" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+        <circle cx="12" cy="10" r="2.5"/>
+      </symbol>
     </svg>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Manjeera Function Halls & Rooms home">
@@ -187,7 +191,10 @@
         <img class="brand-logo" src="assets/manjeera-logo.webp" width="48" height="46" alt="" />
         <span class="brand-name">Manjeera <small>FUNCTION HALLS &amp; ROOMS</small></span>
       </a>
-      <p data-en="Edupayala, Papannapet, Medak" data-te="ఎడుపాయల, పాపన్నపేట, మెదక్">Edupayala, Papannapet, Medak</p>
+      <p class="footer-location">
+        <svg class="location-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#location-icon"/></svg>
+        <span data-en="Edupayala, Papannapet, Medak" data-te="ఎడుపాయల, పాపన్నపేట, మెదక్">Edupayala, Papannapet, Medak</span>
+      </p>
       <a href="tel:+919887766766"><svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#phone-icon"/></svg> +91 98877 66766</a>
       <span class="copyright">© <span id="year"></span> Manjeera Function Halls &amp; Rooms</span>
     </footer>

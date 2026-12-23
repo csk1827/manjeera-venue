@@ -20,6 +20,7 @@ button { font: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .action-icon { width: 18px; height: 18px; display: block; flex: 0 0 auto; fill: currentColor; }
+.location-icon { width: 16px; height: 16px; display: block; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 .site-header {
   height: 82px; padding: 0 7.2%; display: flex; align-items: center; justify-content: space-between;
@@ -135,6 +136,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .footer-brand .brand-name { color: #fff; font-size: 14px; }
 .footer-brand .brand-name small { font-size: 7px; }
 .site-footer p { margin: 0; }
+.site-footer .footer-location { display: flex; align-items: center; gap: 7px; }
 .site-footer > a:not(.brand) { display: inline-flex; align-items: center; gap: 7px; color: #fff; }
 .copyright { color: #8d98a6; }
 .floating-actions { position: fixed; z-index: 6; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; }
