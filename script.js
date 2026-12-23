@@ -1,8 +1,6 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector(".site-nav");
 const languageOptions = document.querySelectorAll(".language-option");
-const hero = document.querySelector(".hero");
-const floatingActions = document.querySelector(".floating-actions");
 
 menuToggle.addEventListener("click", () => {
   const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
@@ -57,13 +55,6 @@ function setLanguage(language) {
 languageOptions.forEach((option) => {
   option.addEventListener("click", () => setLanguage(option.dataset.language));
 });
-
-if ("IntersectionObserver" in window) {
-  const heroObserver = new IntersectionObserver(([entry]) => {
-    floatingActions.hidden = entry.isIntersecting;
-  });
-  heroObserver.observe(hero);
-}
 
 let initialLanguage = "te";
 try {
