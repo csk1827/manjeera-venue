@@ -35,6 +35,12 @@ button { font: inherit; }
 .language-option.active { background: var(--gold); color: var(--navy-deep); }
 body.lang-te { font-family: "Noto Sans Telugu", "Potti Sreeramulu", "Nirmala UI", var(--sans); }
 body.lang-te h1, body.lang-te h2, body.lang-te h3 { line-height: 1.25; }
+body.lang-te .intro { grid-template-columns: minmax(150px, .7fr) minmax(0, 1.7fr); }
+body.lang-te .intro-copy { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+body.lang-te .intro h2 { font-size: clamp(38px, 3.8vw, 52px); }
+body.lang-te .intro-copy > div { padding-top: 0; }
+body.lang-te .section-heading { align-items: flex-start; }
+body.lang-te .section-heading h2 { font-size: clamp(36px, 3.8vw, 48px); }
 .site-nav a:not(.nav-cta):hover, .site-footer a:hover { color: var(--gold); }
 .nav-cta { padding: 12px 19px; border: 1px solid #718096; transition: background .2s, color .2s; }
 .nav-cta:hover { color: var(--navy); background: var(--gold); border-color: var(--gold); }
@@ -212,6 +218,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
   .celebrations { padding-top: 70px; padding-bottom: 72px; }
   .section-heading { display: block; margin-bottom: 29px; }
   .section-heading h2 { margin-top: 17px; text-align: left; }
+  body.lang-te .intro h2, body.lang-te .section-heading h2 { font-size: 36px; }
   .occasion-grid { grid-template-columns: 1fr; gap: 16px; }
   .occasion-image { height: 250px; }
   .occasion-caption { min-height: 53px; }
