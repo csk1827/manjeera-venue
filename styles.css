@@ -264,7 +264,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .photo-placeholder figcaption strong { font: 500 20px var(--serif); }
 .photo-placeholder figcaption small { color: #4f6380; font: 600 9px var(--sans); letter-spacing: 1px; }
 .destination-photo { min-height: 440px; }
-.venue-spaces { padding-top: 41px; padding-bottom: 46px; background: #e6eef8; }
+.venue-spaces { padding-top: 41px; padding-bottom: 46px; background: #d5e0ef; }
 .venue-heading { align-items: flex-start; margin-bottom: 20px; }
 .venue-heading h2 { text-align: right; }
 .venue-intro { max-width: 590px; margin: 0 0 34px auto; color: #56677f; font-size: 14px; line-height: 1.8; text-align: right; }
@@ -281,7 +281,7 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .venue-details > span { display: inline-flex; align-items: center; gap: 8px; }
 .venue-details > span::before { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); content: ""; }
 .venue-details > a { display: inline-flex; align-items: center; gap: 7px; color: var(--navy); font-weight: 700; }
-.celebrations { padding-top: 46px; padding-bottom: 49px; background: #e6eef8; }
+.celebrations { padding-top: 46px; padding-bottom: 49px; background: #d5e0ef; }
 .celebrations .section-heading { align-items: flex-end; }
 .celebrations .section-heading h2 { max-width: 640px; color: var(--navy); font-size: clamp(42px, 4.5vw, 64px); }
 .celebrations .section-heading h2 em { color: #805a2a; }
