@@ -270,6 +270,8 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .venue-intro { max-width: 590px; margin: 0 0 34px auto; color: #56677f; font-size: 14px; line-height: 1.8; text-align: right; }
 .venue-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
 .venue-card { min-width: 0; background: #fff; box-shadow: 0 10px 32px rgba(11,42,96,.06); }
+.facility-photo-real { margin: 0; overflow: hidden; }
+.facility-photo-image { display: block; width: 100%; height: auto; }
 .facility-photo { min-height: 240px; border: 0; }
 .venue-card-amenity .facility-photo { min-height: 200px; }
 .venue-card-copy { padding: 20px 23px 23px; }
