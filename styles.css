@@ -64,6 +64,8 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 .button:hover { transform: translateY(-2px); }
 .button-gold { background: var(--gold); color: var(--navy-deep); }
 .button-gold:hover { background: #e2c58a; }
+.button-whatsapp { background: #075e54; color: #fff; }
+.button-whatsapp:hover { background: #064c45; }
 .button-outline { border: 1px solid rgba(255,255,255,.55); color: #fff; }
 .button-outline:hover { background: rgba(255,255,255,.12); }
 .section-wrap { padding-left: 12.5%; padding-right: 12.5%; }
