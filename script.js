@@ -17,6 +17,19 @@ siteNav.addEventListener("click", (event) => {
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
+const floatingActions = document.querySelector(".floating-actions");
+const hero = document.querySelector(".hero");
+if (floatingActions && hero) {
+  if ("IntersectionObserver" in window) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      floatingActions.classList.toggle("is-after-hero", !entry.isIntersecting);
+    }, { rootMargin: "-1px 0px -1px 0px", threshold: 0 });
+    heroObserver.observe(hero);
+  } else {
+    floatingActions.classList.add("is-after-hero");
+  }
+}
+
 function setLanguage(language) {
   const isTelugu = language === "te";
 
